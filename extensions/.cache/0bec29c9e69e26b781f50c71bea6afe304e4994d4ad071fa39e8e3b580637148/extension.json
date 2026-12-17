@@ -1,0 +1,16 @@
+{
+  "id": "bluemoon.corner-smoothing",
+  "name": "BlueMoon Corner Smoothing Preview",
+  "apiVersion": 1,
+  "capabilities": ["appearance"],
+  "commands": {
+    "windows-amd64": "bin/windows-amd64/bluemoon-smoothing.exe",
+    "linux-amd64": "bin/linux-amd64/bluemoon-smoothing",
+    "darwin-amd64": "bin/darwin-amd64/bluemoon-smoothing",
+    "darwin-arm64": "bin/darwin-arm64/bluemoon-smoothing"
+  },
+  "actions": [
+    {"id": "enabled", "menu": "Extensions", "label": "Enable BlueMoon Corner Smoothing", "kind": "toggle-enabled"},
+    {"id": "preview", "menu": "View", "label": "Show BlueMoon Corner Smoothing", "kind": "toggle-preview"}
+  ]
+}
