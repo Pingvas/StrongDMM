@@ -1,0 +1,7 @@
+﻿# Extracted/built extension cache
+.cache/
+extensions/.cache/
+
+# Local distribution notes
+README.txt
+CHANGELOG-BM.md
